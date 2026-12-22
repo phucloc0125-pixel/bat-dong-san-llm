@@ -1,0 +1,29 @@
+{
+  "districts": {
+    "quan-1": {
+      "chung_cu": {
+        "primary_price": 175.0,
+        "secondary_price": 138.0,
+        "primary_change_pct": 3.2,
+        "secondary_change_pct": -1.2,
+        "price_range": "100 – 250+ tr/m²",
+        "analysis": "Gần như không có nguồn cung mở bán mới (Savills/CBRE); căn hộ hạng sang giữ giá cao, chuyển nhượng thứ cấp thương lượng nhẹ 1-2%.",
+        "change_pct": 1.4,
+        "trend": "Tăng nhẹ"
+      }
+    },
+    "binh-thanh": {
+      "chung_cu": {
+        "primary_price": 118.0,
+        "secondary_price": 86.0,
+        "primary_change_pct": 3.0,
+        "secondary_change_pct": -1.8,
+        "price_range": "65 – 140 tr/m²",
+        "analysis": "Các dự án cao cấp gần Metro & Tân Cảng giữ giá tốt; căn hộ cũ trong hẻm sâu điều chỉnh nhẹ ~1,8% để tăng thanh khoản.",
+        "change_pct": 1.1,
+        "trend": "Tăng nhẹ"
+      }
+    }
+  },
+  "updated_at": "2026-12-13 18:51"
+}

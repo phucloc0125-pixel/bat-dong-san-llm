@@ -1,0 +1,12 @@
+{
+  "name": "real-estate-ai-analytics",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PropAnalytics Portal - Social Media AI Analytics for Real Estate",
+  "scripts": {
+    "dev": "powershell -ExecutionPolicy Bypass -File ./run.ps1",
+    "start": "powershell -ExecutionPolicy Bypass -File ./run.ps1",
+    "backend": "cd backend-ai && call venv\\Scripts\\activate.bat && python -m uvicorn app.main:app --host 0.0.0.0 --port 8000",
+    "frontend": "cd frontend-web && npm run dev"
+  }
+}

@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    background-color: #111827;
+    color: #f1f5f9;
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0A0E1A;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #374151;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #f59e0b;
+  }
+}
+
+@layer components {
+  /* === BDS GOLD BUTTON === */
+  .btn-gold {
+    @apply inline-flex items-center gap-2 px-5 py-2.5 text-white font-semibold rounded-lg text-sm transition-all;
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+    box-shadow: 0 2px 12px rgba(245, 158, 11, 0.2);
+  }
+  .btn-gold:hover {
+    background: linear-gradient(135deg, #fbbf24, #f59e0b);
+    box-shadow: 0 4px 24px rgba(245, 158, 11, 0.3);
+  }
+
+  .btn-outline-gold {
+    @apply inline-flex items-center gap-2 px-5 py-2.5 font-semibold rounded-lg text-sm transition-all;
+    color: #fbbf24;
+    border: 1px solid rgba(245, 158, 11, 0.5);
+  }
+  .btn-outline-gold:hover {
+    background: rgba(245, 158, 11, 0.1);
+  }
+
+  /* === CARD STYLES === */
+  .card-dark {
+    background-color: #1a2235;
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 0.75rem;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+  }
+
+  .card-glass {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 0.75rem;
+  }
+
+  /* === GOLD ACCENT === */
+  .gold-line {
+    height: 2px;
+    width: 3rem;
+    border-radius: 9999px;
+    background: linear-gradient(to right, #f59e0b, #fcd34d);
+    display: block;
+  }
+
+  /* === SECTION TITLE === */
+  .section-title {
+    @apply text-lg font-bold tracking-tight;
+    color: #ffffff;
+  }
+
+  .section-subtitle {
+    @apply text-xs mt-1;
+    color: #94a3b8;
+  }
+
+  /* === TABLE DARK === */
+  .table-dark thead th {
+    @apply py-3 px-4 text-left;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #fbbf24;
+    background-color: #0A0E1A;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+  }
+  .table-dark tbody td {
+    @apply py-3 px-4;
+    font-size: 13px;
+    color: #cbd5e1;
+    border-bottom: 1px solid rgba(255,255,255,0.04);
+  }
+  .table-dark tbody tr:hover {
+    background: rgba(255,255,255,0.025);
+  }
+
+  /* === NAV ACTIVE === */
+  .nav-active {
+    color: #fbbf24;
+    background: linear-gradient(90deg, rgba(245, 158, 11, 0.15), rgba(245, 158, 11, 0.05));
+    border-left: 2px solid #f59e0b;
+    @apply rounded-lg;
+  }
+
+  .nav-inactive {
+    color: #94a3b8;
+    border-left: 2px solid transparent;
+    @apply rounded-lg;
+  }
+  .nav-inactive:hover {
+    color: #f1f5f9;
+    background: rgba(255,255,255,0.05);
+  }
+
+  /* === INPUT DARK === */
+  .input-dark {
+    @apply w-full px-3.5 py-2.5 rounded-lg text-sm transition-all;
+    background-color: #0A0E1A;
+    border: 1px solid rgba(255,255,255,0.1);
+    color: #ffffff;
+  }
+  .input-dark::placeholder {
+    color: #64748b;
+  }
+  .input-dark:focus {
+    outline: none;
+    border-color: #f59e0b;
+    box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.4);
+  }
+
+  /* === BADGES === */
+  .badge-gold {
+    @apply inline-flex items-center px-2 py-0.5 rounded;
+    font-size: 11px;
+    font-weight: 700;
+    background: rgba(245, 158, 11, 0.15);
+    color: #fbbf24;
+    border: 1px solid rgba(245, 158, 11, 0.2);
+  }
+
+  .badge-green {
+    @apply inline-flex items-center px-2 py-0.5 rounded;
+    font-size: 11px;
+    font-weight: 700;
+    background: rgba(16, 185, 129, 0.15);
+    color: #34d399;
+    border: 1px solid rgba(16, 185, 129, 0.2);
+  }
+
+  .badge-red {
+    @apply inline-flex items-center px-2 py-0.5 rounded;
+    font-size: 11px;
+    font-weight: 700;
+    background: rgba(239, 68, 68, 0.15);
+    color: #f87171;
+    border: 1px solid rgba(239, 68, 68, 0.2);
+  }
+
+  .badge-blue {
+    @apply inline-flex items-center px-2 py-0.5 rounded;
+    font-size: 11px;
+    font-weight: 700;
+    background: rgba(59, 130, 246, 0.15);
+    color: #60a5fa;
+    border: 1px solid rgba(59, 130, 246, 0.2);
+  }
+}
+
+@layer utilities {
+  .text-gold-gradient {
+    background: linear-gradient(135deg, #fbbf24, #f59e0b, #d97706);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .bg-pattern {
+    background-image: 
+      linear-gradient(rgba(245, 158, 11, 0.025) 1px, transparent 1px),
+      linear-gradient(to right, rgba(245, 158, 11, 0.025) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  .shadow-gold {
+    box-shadow: 0 4px 24px rgba(245, 158, 11, 0.3);
+  }
+
+  .shadow-gold-sm {
+    box-shadow: 0 2px 12px rgba(245, 158, 11, 0.2);
+  }
+}

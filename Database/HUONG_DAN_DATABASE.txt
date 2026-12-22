@@ -1,0 +1,8 @@
+HƯỚNG DẪN KHỞI TẠO & PHỤC HỒI CƠ SỞ DỮ LIỆU
+==========================================
+1. File realestate_analytics_dump.sql chứa toàn bộ câu lệnh DDL (CREATE TABLE) cho 8 bảng
+   và toàn bộ dữ liệu mẫu (Users, Analyses, AnalysisPosts, Departments, ZaloCustomers,
+   ZaloConversations, ZaloMessages, ZaloAutoReplies).
+2. Khi chạy Backend FastAPI (uvicorn app.main:app), hàm lifespan() trong app/main.py
+   tự động gọi create_tables(), seed_initial_data() và seed_zalo_data() nếu chưa có dữ liệu.
+3. Hoặc có thể chép trực tiếp file realestate_analytics.db vào thư mục backend-ai/.
